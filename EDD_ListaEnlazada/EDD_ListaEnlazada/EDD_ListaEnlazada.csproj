@@ -47,6 +47,7 @@
     <Compile Include="MiListaEnlazada.cs" />
     <Compile Include="MiListaEnlazada_Analisis.cs" />
     <Compile Include="MiListaEnlazada_Busqueda.cs" />
+    <Compile Include="MiListaEnlazada_Ordenamiento.cs" />
     <Compile Include="Nodo.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
